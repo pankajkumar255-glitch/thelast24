@@ -1,11 +1,11 @@
 {
   "sections": [
     "sports",
-    "national",
-    "world",
-    "business",
-    "ai",
     "tech",
-    "entertainment"
+    "business",
+    "national",
+    "entertainment",
+    "world",
+    "ai"
   ]
 }
